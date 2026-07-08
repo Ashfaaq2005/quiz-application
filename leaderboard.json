@@ -1,0 +1,24 @@
+{
+  "leaderboard": [
+    {
+      "name": "Alice",
+      "score": 18,
+      "date": "2026-01-01 10:00"
+    },
+    {
+      "name": "Bob",
+      "score": 16,
+      "date": "2026-01-01 10:05"
+    },
+    {
+      "name": "Charlie",
+      "score": 15,
+      "date": "2026-01-01 10:10"
+    },
+    {
+      "name": "ashfaaq",
+      "score": 0,
+      "date": "2026-07-08 11:45"
+    }
+  ]
+}

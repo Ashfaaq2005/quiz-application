@@ -1,0 +1,164 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does CPU stand for?",
+      "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Central Programming Unit"],
+      "answer": "Central Processing Unit",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which programming language is known as the language of AI and Data Science?",
+      "options": ["Java", "Python", "C", "PHP"],
+      "answer": "Python",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Mars", "Venus", "Jupiter"],
+      "answer": "Mars",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "Which keyword is used to define a function in Python?",
+      "options": ["function", "define", "def", "func"],
+      "answer": "def",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "What is the capital of India?",
+      "options": ["Mumbai", "New Delhi", "Chennai", "Kolkata"],
+      "answer": "New Delhi",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "Which data structure stores key-value pairs?",
+      "options": ["List", "Tuple", "Dictionary", "Set"],
+      "answer": "Dictionary",
+      "category": "General Knowledge",
+      "difficulty": "medium"
+    },
+    {
+      "id": 7,
+      "question": "How many continents are there on Earth?",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "Which company developed the Windows operating system?",
+      "options": ["Apple", "Google", "Microsoft", "IBM"],
+      "answer": "Microsoft",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "Which symbol is used for comments in Python?",
+      "options": ["//", "/* */", "#", "<!-- -->"],
+      "answer": "#",
+      "category": "General Knowledge",
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "question": "Which is the largest ocean on Earth?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+      "answer": "Pacific Ocean",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "Which operator is used for exponentiation in Python?",
+      "options": ["^", "*", "**", "%"],
+      "answer": "**",
+      "category": "General Knowledge",
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is the chemical symbol for Gold?",
+      "options": ["Go", "Ag", "Au", "Gd"],
+      "answer": "Au",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "Which file extension is used for Python files?",
+      "options": [".pt", ".python", ".py", ".pyt"],
+      "answer": ".py",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 14,
+      "question": "Who is known as the Father of Computers?",
+      "options": ["Alan Turing", "Charles Babbage", "Bill Gates", "Steve Jobs"],
+      "answer": "Charles Babbage",
+      "category": "History",
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "Which loop executes at least once in many programming languages?",
+      "options": ["for loop", "while loop", "do-while loop", "foreach loop"],
+      "answer": "do-while loop",
+      "category": "General Knowledge",
+      "difficulty": "hard"
+    },
+    {
+      "id": 16,
+      "question": "Which gas do plants absorb from the atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+      "answer": "Carbon Dioxide",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": 17,
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": ["<link>", "<a>", "<href>", "<url>"],
+      "answer": "<a>",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    },
+    {
+      "id": 18,
+      "question": "Which is the fastest land animal?",
+      "options": ["Tiger", "Horse", "Cheetah", "Lion"],
+      "answer": "Cheetah",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": 19,
+      "question": "Which Python library is mainly used for data analysis?",
+      "options": ["NumPy", "Pandas", "Matplotlib", "TensorFlow"],
+      "answer": "Pandas",
+      "category": "General Knowledge",
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "What does JSON stand for?",
+      "options": ["Java Source Object Notation", "JavaScript Object Notation", "Java Standard Object Network", "Java Structured Object Notation"],
+      "answer": "JavaScript Object Notation",
+      "category": "General Knowledge",
+      "difficulty": "easy"
+    }
+  ]
+}
